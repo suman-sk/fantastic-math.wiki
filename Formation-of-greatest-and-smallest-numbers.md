@@ -14,6 +14,8 @@ b)&nbsp; 9, 1, 3, 8, 6 |  |
 c)&nbsp; 5, 7, 0, 1, 4 |  | 
 d)&nbsp; 6, 2, 1, 8, 7 |  | 
 <br/>
-<br/>
+
+### For concept: https://youtu.be/elEg1xnECx4
+
 
 
