@@ -23,7 +23,7 @@
  <br/>
 
 ## 3.&nbsp; **Arrange the following set of numbers from greatest to smallest.** 
-**a.** &nbsp; 48914,&nbsp; 49121,&nbsp; 1506,&nbsp; 21021,&nbsp; 61110 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+**a.** &nbsp; 48914,&nbsp; 49121,&nbsp; 1506,&nbsp; 21021,&nbsp; 61110 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
          ______________________________________________________
 <br/>
 <br/>
