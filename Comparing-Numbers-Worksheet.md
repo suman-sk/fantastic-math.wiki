@@ -14,11 +14,24 @@
          ______________________________________________________
 <br/>
 <br/>
- **a.** &nbsp; 823401,&nbsp; 99100,&nbsp; 69140,&nbsp; 210,&nbsp; 31000 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; 
+ **b.** &nbsp; 823401,&nbsp; 99100,&nbsp; 69140,&nbsp; 210,&nbsp; 31000 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; 
          ______________________________________________________
 <br/>
 <br/>
- **a.** &nbsp; 42810,&nbsp; 69410,&nbsp; 123100,&nbsp; 6100,&nbsp; 31201 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; 
+ **c.** &nbsp; 42810,&nbsp; 69410,&nbsp; 123100,&nbsp; 6100,&nbsp; 31201 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; 
+         ______________________________________________________
+ <br/>
+
+## 3.&nbsp; **Arrange the following set of numbers from greatest to smallest.** 
+**a.** &nbsp; 48914,&nbsp; 49121,&nbsp; 1506,&nbsp; 21021,&nbsp; 61110 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+         ______________________________________________________
+<br/>
+<br/>
+ **b.** &nbsp; 32691,&nbsp; 41300,&nbsp; 13619,&nbsp; 9100,&nbsp; 13100 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; 
+         ______________________________________________________
+<br/>
+<br/>
+ **c.** &nbsp; 91310,&nbsp; 61400,&nbsp; 31901,&nbsp; 41001,&nbsp; 53002 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; 
          ______________________________________________________
  
  
