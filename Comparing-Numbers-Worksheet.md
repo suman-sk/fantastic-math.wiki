@@ -10,20 +10,19 @@
 <br/>
 
 ## 2.&nbsp; **Arrange the following set of numbers from smallest to greatest.** 
-**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212 &nbsp; 
-**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212
+**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+         ______________________________________________________
 <br/>
 <br/>
-**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212 &nbsp; 
-**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212
+ **a.** &nbsp; 823401,&nbsp; 99100,&nbsp; 69140,&nbsp; 210,&nbsp; 31000 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; 
+         ______________________________________________________
 <br/>
 <br/>
-**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212
-**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212
+ **a.** &nbsp; 42810,&nbsp; 69410,&nbsp; 123100,&nbsp; 6100,&nbsp; 31201 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; 
+         ______________________________________________________
+ 
+ 
 
-
-**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212
-**a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212
 
 
 
