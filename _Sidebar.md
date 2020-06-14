@@ -1,10 +1,8 @@
 [Home](https://github.com/suman-sk/fantastic-math/wiki)
 
 
-1. &nbsp; **Knowing our numbers Worksheets**
+**Knowing our numbers Worksheets**
+* [Comparing numbers](https://github.com/suman-sk/fantastic-math/wiki/Comparing-Numbers-Worksheet)
+* [Forming greatest and smallest number using given digits](https://github.com/suman-sk/fantastic-math/wiki/Formation-of-greatest-and-smallest-numbers)
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * [Comparing numbers](https://github.com/suman-sk/fantastic-math/wiki/Comparing-Numbers-Worksheet)
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; * [Forming greatest and smallest number using given digits](https://github.com/suman-sk/fantastic-math/wiki/Formation-of-greatest-and-smallest-numbers)
-
-2.  &nbsp; **Multiplication**
+**Multiplication**
