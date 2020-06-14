@@ -33,7 +33,19 @@
 <br/>
  **c.** &nbsp; 91310,&nbsp; 61400,&nbsp; 31901,&nbsp; 41001,&nbsp; 53002 &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; 
          ______________________________________________________
+ <br/>
+
+## 4.&nbsp; **Circle the greater number in each pair .** 
+**a.** &nbsp; 41291,&nbsp; 61231 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
  
+**b.** &nbsp; 3101,&nbsp; 1401 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+
+**c.** &nbsp; 6900,&nbsp; 6901 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+
+
+
+
+
  
 
 
