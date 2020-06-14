@@ -1,4 +1,4 @@
-## 1.&nbsp; **Compare the numbers by using <, >, = .** 
+###  1.&nbsp; **Compare the numbers by using <, >, = .** 
 **a.** &nbsp; 21,242 _____ 23,400 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 **b.** &nbsp; 83,102 _____ 3,211 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 **c.** &nbsp; 60,001 _____ 30,121 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
@@ -9,7 +9,7 @@
 **f.** &nbsp; 2,468  _____ 11,241 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 <br/>
 
-## 2.&nbsp; **Arrange the following set of numbers from smallest to greatest.** 
+###  2.&nbsp; **Arrange the following set of numbers from smallest to greatest.** 
 **a.** &nbsp; 49864,&nbsp; 4691,&nbsp; 48861,&nbsp; 2300,&nbsp; 6212 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
          ______________________________________________________
 <br/>
@@ -22,7 +22,7 @@
          ______________________________________________________
  <br/>
 
-## 3.&nbsp; **Arrange the following set of numbers from greatest to smallest.** 
+###  3.&nbsp; **Arrange the following set of numbers from greatest to smallest.** 
 **a.** &nbsp; 48914,&nbsp; 49121,&nbsp; 1506,&nbsp; 21021,&nbsp; 61110 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
          ______________________________________________________
 <br/>
@@ -35,7 +35,7 @@
          ______________________________________________________
  <br/>
 
-## 4.&nbsp; **Circle the greater number in each pair .** 
+###  4.&nbsp; **Circle the greater number in each pair .** 
 **a.** &nbsp; 41291,&nbsp; 61231 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
  
 **b.** &nbsp; 3101,&nbsp; 1401 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
