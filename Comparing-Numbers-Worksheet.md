@@ -41,6 +41,7 @@
 **b.** &nbsp; 3101,&nbsp; 1401 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 
 **c.** &nbsp; 6900,&nbsp; 6901 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+### For concept: https://youtu.be/Jdn1VrUbHpQ
 
 
 
