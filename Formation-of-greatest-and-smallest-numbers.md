@@ -1,3 +1,4 @@
+### For concept refer :-> https://youtu.be/elEg1xnECx4
 ### 1. &nbsp; Arrange the following digits to create the greatest and smallest four digit numbers.(digits not to be repeated)
 &nbsp; &nbsp;Digits | Greatest number | Smallest number
 ------------ | ------------- | -------------
@@ -15,7 +16,6 @@ c)&nbsp; 5, 7, 0, 1, 4 |  |
 d)&nbsp; 6, 2, 1, 8, 7 |  | 
 <br/>
 
-### For concept: https://youtu.be/elEg1xnECx4
 
 
 
