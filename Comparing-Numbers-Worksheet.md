@@ -1,3 +1,5 @@
+### For concept refer :-> https://youtu.be/Jdn1VrUbHpQ
+
 ###  1.&nbsp; **Compare the numbers by using <, >, = .** 
 **a.** &nbsp; 21,242 _____ 23,400 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 **b.** &nbsp; 83,102 _____ 3,211 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
@@ -43,8 +45,6 @@
 **c.** &nbsp; 6900,&nbsp; 6901 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 <br/>
 <br/>
-
-### For concept: https://youtu.be/Jdn1VrUbHpQ
 
 
 
