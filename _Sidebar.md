@@ -5,3 +5,4 @@
 * [Forming greatest and smallest number using given digits](https://github.com/suman-sk/fantastic-math/wiki/Formation-of-greatest-and-smallest-numbers)
 
 **Multiplication**
+* [Basic concepts](https://github.com/suman-sk/fantastic-math/wiki/Multiplication-worksheet)
