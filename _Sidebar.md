@@ -6,4 +6,4 @@
 
 **Multiplication**
 * [Basic concepts](https://github.com/suman-sk/fantastic-math/wiki/Multiplication-worksheet)
-* [Multi digit Multiplication]
+* [Multi digit Multiplication](https://github.com/suman-sk/fantastic-math/wiki/Multi-digit-Multiplication)
