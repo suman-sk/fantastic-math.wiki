@@ -1,6 +1,6 @@
 ### For concept refer :-> https://youtu.be/lMhZYA805LI
 
-### ###  &nbsp; **Multiply:** 
+### &nbsp; **Multiply:** 
 &nbsp; **1.** &nbsp; 2 × 2 = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
 &nbsp; &nbsp;
 
