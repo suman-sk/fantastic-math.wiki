@@ -1,12 +1,15 @@
 ## Answer key
 ###  1.&nbsp; **Compare the numbers by using <, >, = .** 
-**a.** &nbsp; 21,242 **<** 23,400 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-**b.** &nbsp; 83,102 **>** 3,211 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+**a.** &nbsp; 21,242 **<** 23,400 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+ 
+**b.** &nbsp; 83,102 **>** 3,211 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+ 
 **c.** &nbsp; 60,001 **>** 30,121 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
-<br/>
-<br/>
+
 **d.** &nbsp; 11,010 **<** 21,010 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+
 **e.** &nbsp; 23,181 **=** 23,181 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+
 **f.** &nbsp; 2,468  **<** 11,241 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 <br/>
 
