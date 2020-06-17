@@ -43,3 +43,4 @@
 &nbsp; **20.** &nbsp; 1234 × 7 = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
 <br/>
 <br/>
+**Answer key:** https://github.com/suman-sk/fantastic-math/wiki/Answer-key-of-Multi-digit-Multiplication
