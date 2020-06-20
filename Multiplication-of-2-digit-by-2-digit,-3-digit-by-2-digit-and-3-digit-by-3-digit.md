@@ -37,4 +37,4 @@
 &nbsp; **5.** &nbsp; 290 × 178 = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
 <br/>
 <br/>
-**Answer key:** 
+**Answer key:** https://github.com/suman-sk/fantastic-math/wiki/Answer-key-of-multiplication-of-2-digit-and--3-digit-numbers
