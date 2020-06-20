@@ -1,4 +1,4 @@
-### For concept refer :-> 
+### For concept refer :-> https://youtu.be/5j9SQ2JU71o
 
 ###  &nbsp; **Multiply 2 digit number by 2 digit number.** 
 &nbsp; **1.** &nbsp; 46 × 32  = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
