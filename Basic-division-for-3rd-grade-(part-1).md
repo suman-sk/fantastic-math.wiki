@@ -7,11 +7,15 @@
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5 |  | 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6 |  | 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7 |  | 
-### 2. &nbsp; **Arrange the following digits to create the greatest and smallest five digit numbers.(digits not to be repeated)**
-&nbsp;  s. no. | Digits | Greatest number | Smallest number
------------- | ------------- | ------------- | -------------
-&nbsp; a)|&nbsp; 3, 6, 2, 0, 4 |  | 
-&nbsp; b)|&nbsp; 9, 1, 3, 8, 6 |  | 
-&nbsp; c)|&nbsp; 5, 7, 0, 1, 4 |  | 
-&nbsp; d)|&nbsp; 6, 2, 1, 8, 7 |  | 
-<br/>
+
+### 2. &nbsp;**Divide and check your answer.** 
+&nbsp; **1.** &nbsp; 37 ÷ 3 = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;
+
+&nbsp; **2.** &nbsp; 52 ÷ 4 = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+
+&nbsp; **3.** &nbsp; 63 ÷ 2 = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+
+&nbsp; **4.** &nbsp; 60 ÷ 5 = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+
+&nbsp; **5.** &nbsp; 96 ÷ 8 = __________________ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
