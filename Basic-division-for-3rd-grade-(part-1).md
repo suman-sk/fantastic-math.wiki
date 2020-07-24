@@ -2,7 +2,7 @@
 ### 1. &nbsp; Use 30 rajma seeds. Put them into equal groups. How many groups are there? How many are left over?
 &nbsp; Number of seeds | Number in each group | Number of groups | Remainder
 ------------ | ------------- | ------------- | ------------- 
-&nbsp; 30| &nbsp; 3 |  | 
+&nbsp;   30| &nbsp;   3 |  | 
 &nbsp; 30| &nbsp; 4 |  | 
 &nbsp; 30| &nbsp; 5 |  | 
 &nbsp; 30| &nbsp; 6 |  | 
