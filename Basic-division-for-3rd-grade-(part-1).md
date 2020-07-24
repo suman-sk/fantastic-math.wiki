@@ -2,11 +2,11 @@
 ### 1. &nbsp; Use 30 rajma seeds. Put them into equal groups. How many groups are there? How many are left over?
 &nbsp; Number of seeds | Number in each group | Number of groups | Remainder
 ------------ | ------------- | ------------- | ------------- 
-&nbsp;   30| &nbsp;   3 |  | 
-&nbsp; 30| &nbsp; 4 |  | 
-&nbsp; 30| &nbsp; 5 |  | 
-&nbsp; 30| &nbsp; 6 |  | 
-&nbsp; 30| &nbsp; 7 |  | 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  30| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 3 |  | 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 4 |  | 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 5 |  | 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6 |  | 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 30| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 7 |  | 
 ### 2. &nbsp; **Arrange the following digits to create the greatest and smallest five digit numbers.(digits not to be repeated)**
 &nbsp;  s. no. | Digits | Greatest number | Smallest number
 ------------ | ------------- | ------------- | -------------
