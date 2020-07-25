@@ -1,4 +1,4 @@
-### For concept refer :-> 
+### For concept refer :-> https://youtu.be/2ZWVy97aRJw
 ### 1. &nbsp; Use 30 rajma seeds. Put them into equal groups. How many groups are there? How many are left over?
 &nbsp; Number of seeds | Number in each group | Number of groups | Remainder
 ------------ | ------------- | ------------- | ------------- 
