@@ -1,1 +1,1 @@
-![alt text](34)
+![alt text](https://github.com/suman-sk/fantastic-math/blob/master/images/Solution%20of%20coins%20puzzle.png)
